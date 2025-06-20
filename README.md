@@ -1,17 +1,15 @@
-<h1 align="center">
- Hi 👋 I'm Qamar 🐰</h1>
- <div align="center">
-  <img src='https://readme-typing-svg.demolab.com?font=Space+Mono&pause=1000&color=00bf63&center=true&width=435&lines=Full time learner ;Part time Data Pro' alt='Typing SVG' />
-</div>
+<h1> Hi 👋 I'm Qamar 🐰 </h1>
 
-<h2 align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=50&color=00BF63&width=435&lines=Full+time+learner;Part+time+Data+Pro)](https://git.io/typing-svg)
+
+<h2>
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW40NW04dmQ4eTF5eHl5am8xNXQxM3F1YW9zaHRsMmNhdDE2MnFsMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i7TbtCxjfhn7GJKSQG/giphy.gif" alt="Welcome GIF" />
 </h2>
 
 
 # About Me
-- Passionate data analyst turning data into actionable insights.
-- Enjoy working with data to solve complex business problems and impact business decision-making.
+- Passionate analyst, turning data into actionable insights.
+- Enjoy working with data to solve complex business problems & drive impactful business decision-making.
 
   <br>
 
