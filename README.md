@@ -14,23 +14,16 @@
   <br>
 
 
-# My Projects 🛠️  
+# My Projects 🛠️
 
-<a href="https://github.com/Qamar247/EliteEdge">
-  <img width=320 align="center" src='https://github-readme-stats.vercel.app/api/pin/?username=Qamar247&repo=EliteEdge&show_icons=true&theme=holi&hide_border=true&border_radius=20&bg_color=0c3666'>
-</a>
-
-<a href="https://github.com/Qamar247/GradeMate-Predictive-Student-Performance">
-  <img width=320 align="center" src='https://github-readme-stats.vercel.app/api/pin/?username=Qamar247&repo=GradeMate-Predictive-Student-Performance&show_icons=true&theme=holi&hide_border=true&border_radius=20&bg_color=0c3666'>
-</a>
-
-<a href="https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI">
-  <img width=320 align="center" src='https://github-readme-stats.vercel.app/api/pin/?username=Qamar247&repo=NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI&show_icons=true&theme=holi&hide_border=true&border_radius=20&bg_color=0c3666'>
-</a>
+| Project | What it does | Tools | Run it |
+|---|---|---|---|
+| [**NovaTerra – Marketing Campaign ROI**](https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI) | Customer segmentation (RFM), channel analysis and response prediction to raise campaign ROI | Python, pandas, scikit-learn, Plotly, mlxtend | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI/blob/main/Optimizing_Marketing_Campaigns_for_Enhanced_ROI_A_Data_Driven_Approach.ipynb) |
+| [**EliteEdge Gaming – Subscriber Growth**](https://github.com/Qamar247/EliteEdge) | Monthly and six-month paid net growth, new vs. renewals vs. reclaims for a subscription business | Python, pandas, Plotly, Seaborn | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/EliteEdge/blob/main/EliteEdge_Gaming.ipynb) |
+| [**GradeMate – Student Performance Prediction**](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance) | Regression models that predict student scores from study hours, GPA and activities | Python, scikit-learn, Plotly | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/GradeMate_Predictive_Student_Performance.ipynb) |
 
 <br>
-<br>
-  
+
 # 🛠️ Tech Skills
 
 - **🐍 Programming Languages**:
@@ -59,13 +52,13 @@
   <br>
   <br>
 
-- **:📊 Data Visualization**:
+- **📊 Data Visualization**:
 
   <img src='https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white' alt="Tableau" style="height: 26px; width: 90px;"/>
   <img src='https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=Power-BI&logoColor=black'alt="Power-BI" style="height: 26px; width: 90px;" />
   <img src='https://img.shields.io/badge/Looker%20Studio-4285F4?logo=looker&logoColor=white'alt="LookerStudio" style="height: 26px; width: 100px;"/>
   <img src='https://img.shields.io/badge/Seaborn-4C72B0?logo=seaborn&logoColor=white' alt="seaborn" style="height: 26px; width: 80px;" />
-  <img src='https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white'alt="matplotlib" style="height: 26px; width: 100px;" />
+  <img src='https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white'alt="plotly" style="height: 26px; width: 100px;" />
   <img src='https://img.shields.io/badge/Matplotlib-11557C?logo=matplotlib&logoColor=white' alt="matplotlib" style="height: 26px; width: 100px;" />
   <br>
   <br>
